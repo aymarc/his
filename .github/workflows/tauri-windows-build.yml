@@ -1,0 +1,96 @@
+name: Build Tauri Windows
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - .github/workflows/tauri-windows-build.yml
+      - app/**
+      - internals/**
+      - public/**
+      - server/**
+      - src-tauri/**
+      - babel.config.js
+      - package.json
+      - pnpm-lock.yaml
+      - postcss.config.js
+
+permissions:
+  contents: read
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    env:
+      CI: true
+      RUST_BACKTRACE: 1
+      ARTIFACT_NAME: tauri-windows-bundle
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.32.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install frontend dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build Windows bundle
+        run: pnpm tauri:build
+
+      - name: Stage Windows artifacts
+        shell: pwsh
+        run: |
+          $artifactRoot = Join-Path $PWD "artifacts/$env:ARTIFACT_NAME"
+          $bundleRoot = Join-Path $PWD "src-tauri/target/release/bundle"
+          $releaseRoot = Join-Path $PWD "src-tauri/target/release"
+
+          New-Item -ItemType Directory -Force -Path $artifactRoot | Out-Null
+
+          $bundleDirs = @("nsis", "msi")
+          foreach ($bundleDir in $bundleDirs) {
+            $source = Join-Path $bundleRoot $bundleDir
+            if (Test-Path $source) {
+              $destination = Join-Path $artifactRoot "bundle/$bundleDir"
+              New-Item -ItemType Directory -Force -Path $destination | Out-Null
+              Copy-Item -Path (Join-Path $source "*") -Destination $destination -Recurse -Force
+            }
+          }
+
+          if (Test-Path $releaseRoot) {
+            $releaseDestination = Join-Path $artifactRoot "release"
+            New-Item -ItemType Directory -Force -Path $releaseDestination | Out-Null
+
+            Get-ChildItem -Path $releaseRoot -File |
+              Where-Object { $_.Extension -in @('.exe', '.msi') } |
+              Copy-Item -Destination $releaseDestination -Force
+          }
+
+          $artifactFiles = Get-ChildItem -Path $artifactRoot -File -Recurse
+          if ($artifactFiles.Count -eq 0) {
+            throw "No Windows installer or executable was found under src-tauri/target/release."
+          }
+
+      - name: Upload Windows bundle artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.ARTIFACT_NAME }}
+          path: artifacts/${{ env.ARTIFACT_NAME }}
+          if-no-files-found: error
+          retention-days: 14

@@ -1,0 +1,261 @@
+
+> dandelion_pro@2.6.2 start /home/chris/projects/his-local/frontend
+> cross-env NODE_ENV=development PORT=3002 node server
+
+Server started ! ✓
+
+Access URLs:
+-----------------------------------
+Localhost: http://localhost:3002
+      LAN: http://192.168.0.177:3002
+-----------------------------------
+Press CTRL-C to stop
+Webpack is building script...
+    
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+6 │ @import "../variables";
+  │         ^^^^^^^^^^^^^^
+  ╵
+    app/styles/layout/base.scss 6:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+7 │ @import "variables";
+  │         ^^^^^^^^^^^
+  ╵
+    app/styles/layout/base.scss 7:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+9 │ @import "buttons";
+  │         ^^^^^^^^^
+  ╵
+    app/styles/layout/base.scss 9:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   ╷
+10 │ @import "forms";
+   │         ^^^^^^^
+   ╵
+    app/styles/layout/base.scss 10:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   ╷
+11 │ @import "layout";
+   │         ^^^^^^^^
+   ╵
+    app/styles/layout/base.scss 11:9  root stylesheet
+
+WARNING: 7 repetitive deprecation warnings omitted.
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import "./../mixins";
+  │         ^^^^^^^^^^^^^
+  ╵
+    app/styles/components/Form.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import "mixins/bourbon";
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    app/styles/mixins.scss 1:9           @import
+    app/styles/components/Form.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+2 │ @import "mixins/neat";
+  │         ^^^^^^^^^^^^^
+  ╵
+    app/styles/mixins.scss 2:9           @import
+    app/styles/components/Form.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+3 │ @import "mixins/pallete";
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    app/styles/mixins.scss 3:9           @import
+    app/styles/components/Form.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import "node_modules/bourbon/core/_bourbon.scss";
+  │         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  ╵
+    app/styles/mixins/bourbon.scss 1:9   @import
+    app/styles/mixins.scss 1:9           @import
+    app/styles/components/Form.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+Suggestion: if(sass($pseudo): $input + ":" + $pseudo; else: $input)
+
+More info: https://sass-lang.com/d/if-function
+
+   ╷
+23 │     $input: if($pseudo, $input + ":" + $pseudo, $input);
+   │             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   ╵
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/bourbon/utilities/_assign-inputs.scss 23:13  @import
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/_bourbon.scss 19:9                           @import
+    app/styles/mixins/bourbon.scss 1:9                                                                      @import
+    app/styles/mixins.scss 1:9                                                                              @import
+    app/styles/components/Form.scss 1:9                                                                     root stylesheet
+
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+Suggestion: if(sass(length($values) < 2): $a; else: nth($values, 2))
+
+More info: https://sass-lang.com/d/if-function
+
+   ╷
+24 │   $b: if(length($values) < 2, $a, nth($values, 2));
+   │       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   ╵
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/bourbon/utilities/_compact-shorthand.scss 24:7  @import
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/_bourbon.scss 20:9                              @import
+    app/styles/mixins/bourbon.scss 1:9                                                                         @import
+    app/styles/mixins.scss 1:9                                                                                 @import
+    app/styles/components/Form.scss 1:9                                                                        root stylesheet
+
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+Suggestion: if(sass(length($values) < 3): $a; else: nth($values, 3))
+
+More info: https://sass-lang.com/d/if-function
+
+   ╷
+25 │   $c: if(length($values) < 3, $a, nth($values, 3));
+   │       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   ╵
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/bourbon/utilities/_compact-shorthand.scss 25:7  @import
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/_bourbon.scss 20:9                              @import
+    app/styles/mixins/bourbon.scss 1:9                                                                         @import
+    app/styles/mixins.scss 1:9                                                                                 @import
+    app/styles/components/Form.scss 1:9                                                                        root stylesheet
+
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+Suggestion: if(sass(length($values) < 4): 2; else: 4)
+
+More info: https://sass-lang.com/d/if-function
+
+   ╷
+26 │   $d: if(length($values) < 2, $a, nth($values, if(length($values) < 4, 2, 4)));
+   │                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   ╵
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/bourbon/utilities/_compact-shorthand.scss 26:48  @import
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/_bourbon.scss 20:9                               @import
+    app/styles/mixins/bourbon.scss 1:9                                                                          @import
+    app/styles/mixins.scss 1:9                                                                                  @import
+    app/styles/components/Form.scss 1:9                                                                         root stylesheet
+
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+Suggestion: if(sass(length($values) < 2): $a; else: nth($values, if(length($values) < 4, 2, 4)))
+
+More info: https://sass-lang.com/d/if-function
+
+   ╷
+26 │   $d: if(length($values) < 2, $a, nth($values, if(length($values) < 4, 2, 4)));
+   │       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   ╵
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/bourbon/utilities/_compact-shorthand.scss 26:7  @import
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/_bourbon.scss 20:9                              @import
+    app/styles/mixins/bourbon.scss 1:9                                                                         @import
+    app/styles/mixins.scss 1:9                                                                                 @import
+    app/styles/components/Form.scss 1:9                                                                        root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use string.unquote instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   ╷
+22 │     $input: unquote($input);
+   │             ^^^^^^^^^^^^^^^
+   ╵
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/bourbon/utilities/_assign-inputs.scss 22:13  -assign-inputs()
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/bourbon/library/_buttons.scss 27:15          @import
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/_bourbon.scss 33:9                           @import
+    app/styles/mixins/bourbon.scss 1:9                                                                      @import
+    app/styles/mixins.scss 1:9                                                                              @import
+    app/styles/components/Form.scss 1:9                                                                     root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use list.append instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   ╷
+24 │     $list: append($list, $input, comma);
+   │            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   ╵
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/bourbon/utilities/_assign-inputs.scss 24:12  -assign-inputs()
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/bourbon/library/_buttons.scss 27:15          @import
+    node_modules/.pnpm/bourbon@5.1.0/node_modules/bourbon/core/_bourbon.scss 33:9                           @import
+    app/styles/mixins/bourbon.scss 1:9                                                                      @import
+    app/styles/mixins.scss 1:9                                                                              @import
+    app/styles/components/Form.scss 1:9                                                                     root stylesheet
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+WARNING: 70 repetitive deprecation warnings omitted.
+
+<i> [webpack-dev-middleware] wait until bundle finished: /__webpack_hmr
+webpack built b765e92ec5f03b04f330 in 10032ms

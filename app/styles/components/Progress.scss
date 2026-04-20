@@ -1,0 +1,18 @@
+@use "../../styles/mixins/pallete" as palette;
+
+// Fill Background
+.bgInfo div{
+  background: palette.material-color('blue', '300')
+}
+.bgSuccess div{
+  background: palette.material-color('green', '300')
+}
+.bgWarning div{
+  background: palette.material-color('orange', '300')
+}
+.bgError div{
+  background: palette.material-color('red', '300')
+}
+.bgDefault div{
+  background: palette.material-color('grey', '700')
+}

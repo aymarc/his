@@ -1,0 +1,104 @@
+@use "../../styles/mixins/pallete" as palette;
+
+@mixin theme() {
+  width: 100%;
+  display: flex;
+  padding: 10px;
+  background: none;
+  border: none;
+}
+
+// Fill Background
+.bgInfo, div.bgInfo{
+  background: palette.material-color('blue', '300');
+  button{
+    color: palette.material-color('blue', '900');
+  }
+}
+.bgSuccess, div.bgSuccess{
+  background: palette.material-color('green', '300');
+  button{
+    color: palette.material-color('green', '900');
+  }
+}
+.bgWarning, div.bgWarning{
+  background: palette.material-color('orange', '300');
+  button{
+    color: palette.material-color('orange', '900');
+  }
+}
+.bgError, div.bgError{
+  background: palette.material-color('red', '300');
+  button{
+    color: palette.material-color('red', '900');
+  }
+}
+.bgDefault, div.bgDefault{
+  background: palette.material-color('grey', '700')
+}
+
+// Fill Background Table Row
+table tr{
+  &.bgInfo{
+    background: palette.material-color('blue', '50');
+    td{
+      color: palette.material-color('blue', '500');
+    }
+  }
+  &.bgSuccess{
+    background: palette.material-color('green', '50');
+    td{
+      color: palette.material-color('green', '500');
+    }
+  }
+  &.bgWarning{
+    background: palette.material-color('orange', '50');
+    td{
+      color: palette.material-color('orange', '500');
+    }
+  }
+  &.bgError{
+    background: palette.material-color('red', '50');
+    td{
+      color: palette.material-color('red', '500');
+    }
+  }
+  &.bgDefault{
+    background: #FFF;
+    td{
+      color: #212121
+    }
+  }
+}
+
+// Icon Background
+.messageInfo{
+  @include theme();
+  .icon{
+    background: palette.material-color('blue', '300')
+  }
+}
+.messageSuccess{
+  @include theme();
+  .icon{
+    background: palette.material-color('green', '300')
+  }
+}
+.messageWarning{
+  @include theme();
+  .icon{
+    background: palette.material-color('orange', '300')
+  }
+}
+.messageError{
+  @include theme();
+  .icon{
+    background: palette.material-color('red', '300')
+  }
+}
+.messageDefault{
+  @include theme();
+  .icon{
+    background: palette.material-color('grey', '300')
+  }
+}

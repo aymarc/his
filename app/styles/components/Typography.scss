@@ -1,0 +1,99 @@
+@use "../../styles/mixins/pallete" as palette;
+
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800');
+
+// Font Weight
+.light{
+  font-weight: 300
+}
+.regular{
+  font-weight: 400
+}
+.medium{
+  font-weight: 600
+}
+.bold{
+  font-weight: 700
+}
+.bolder{
+  font-weight: 800
+}
+
+// Font stlye
+.italic {
+  font-style: italic
+}
+.underline {
+  text-decoration: underline
+}
+.lineThrought {
+  text-decoration: line-through
+}
+
+// Color
+.textInfo{
+  color: palette.material-color('blue', '500') !important;
+}
+.textSuccess{
+  color: palette.material-color('green', '500') !important;
+}
+.textWarning{
+  color: palette.material-color('orange', '500') !important;
+}
+.textError{
+  color: palette.material-color('red', '500') !important;
+}
+.textGreyDark{
+  color: palette.material-color('blue-grey', '900') !important;
+}
+.textGrey{
+  color: palette.material-color('blue-grey', '400') !important;
+}
+.textGreyLight{
+  color: palette.material-color('blue-grey', '100') !important;
+}
+
+// Transform
+.capitalyze{
+  text-transform: capitalize
+}
+.uppercase{
+  text-transform: uppercase
+}
+.lowercase{
+  text-transform: lowercase
+}
+
+// Align
+.textLeft{
+  text-align: left
+}
+.textRight{
+  text-align: right
+}
+.textCenter{
+  text-align: center;
+}
+.textJustify{
+  text-align: justify;
+}
+
+// List
+.list{
+  list-style: disc;
+  margin-left: 20px;
+  ul {
+    list-style: circle;
+    margin-left: 20px;
+  }
+}
+
+.orderedlist{
+  list-style: decimal;
+  margin-left: 20px;
+  ul {
+    list-style: lower-alpha;
+    margin-left: 20px;
+  }
+}
+
